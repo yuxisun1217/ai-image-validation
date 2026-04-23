@@ -1,0 +1,19 @@
+Image name,EUS only,E2S,E4S,Project
+rhel-azure-3p-aarch64,No,No,No,9
+rhel-cvm-azure,No,Yes,No,9|10
+rhel-ec2-3p,No,No,No,9|10
+rhel-ec2-aarch64,No,Yes,No,9|10
+rhel-ec2,No,Yes,No,9|10
+rhel-ha-azure,Yes,Yes,No,9|10
+rhel-ha-ec2,Yes,Yes,No,9|10
+rhel-lvm-azure-aarch64,No,Yes,No,9
+rhel-lvm-azure,No,Yes,No,9|10
+rhel-lvm-ec2-3p,No,No,No,9|10
+rhel-raw-azure,No,Yes,No,9|10
+rhel-sap-apps-azure,Yes,Yes,No,9
+rhel-sap-ec2-3p,Yes,Yes,Yes,9|10
+rhel-sap-ec2,Yes,Yes,Yes,9|10
+rhel-sap-ha-azure-3p,Yes,Yes,Yes,9
+rhel-sap-ha-azure,Yes,Yes,Yes,+9
+rhel-azure-3p,No,No,No,9|10
+rhel-hpc-azure,Yes,Yes,Yes,9.8
